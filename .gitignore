@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+ENV/
+
+# Dados e saídas geradas (mantém o código limpo)
+dados/*.csv
+dados/*.txt
+!dados/.gitkeep
+
+# Arquivos temporários e logs
+*.log
+*.tmp
+
+# IDEs / Editores
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+desktop.ini
